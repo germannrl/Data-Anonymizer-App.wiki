@@ -1,5 +1,7 @@
-[1] J. Domingo-Ferrer, J.M. Mateo-Sanz, _Practical data-oriented microaggregation for statistical disclosure control_, in: _IEEE Transactions on Knowledge and Data Engineering_, 2002, pp. 189-201.
+[1] Martínez, S., Sánchez, D., Valls, A.: A semantic framework to protect the privacy of electronic health records with non-numerical attributes. Journal of biomedical informatics 46(2), 294-303 (2013).
+doi:10.1016/j.jbi.2012.11.005
 
-[2] V. Ciriani, S. De Capitani di Vimercati, S. Foresti, P. Samarati, _Microdata Protection_, in: _Secure Data Management in Decentralized Systems_, Springer, 2007, pp. 291-321.
+[2]  Rodriguez-Garcia, M., Batet, M., Sánchez, D.: A semantic framework for noise addition with nominal data.
+Know.-Based Syst. 122(C), 103-118 (2017). doi:10.1016/j.knosys.2017.01.032
 
-[3] M. Rodriguez-Garcia, M. Batet, D. Sánchez, _Utility-preserving privacy protection of nominal data sets via semantic rank swapping_, Information Fusion,45, 2019, pp. 282-295.
+[3] Rodriguez-Garcia, M., Batet, M., Sánchez, D.: Utility-preserving privacy protection of nominal data sets via semantic rank swapping, Information Fusion. 45, 282-295 (2019).
